@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom styling for certificate fonts and print media */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide app dashboard header, controls, form editor during print */
+  nav,
+  header,
+  aside,
+  .print\\:hidden,
+  button,
+  .no-print {
+    display: none !important;
+  }
+
+  /* Make certificate container fill page with clean page breaks */
+  .cert-page-sheet {
+    box-shadow: none !important;
+    margin: 0 !important;
+    page-break-after: always !important;
+    break-after: page !important;
+  }
+
+  @page {
+    margin: 0;
+    size: auto;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Petroleum Inspection Certificate Generator",
+  "description": "Professional engineering inspection certificate generator for Latright Investment Nigeria Limited, supporting Pressure Test, Trainee Attendant, Leak Test, Calibration Certificates, and Calibration Charts with live preview, QR code verification, and high-resolution PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
